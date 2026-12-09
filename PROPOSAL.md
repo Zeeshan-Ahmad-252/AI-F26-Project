@@ -3,7 +3,7 @@
 ## Team
 | Name | Roll Number | GitHub Username | Branch Name |
 | :--- | :--- | :--- | :--- |
-| Zeeshan Ahmad | 24014119-252 | Zeeshan-Ahmad-252zeeshan-252 |
+| Zeeshan Ahmad | 24014119-252 | Zeeshan-Ahmad-252|zeeshan-252 |
 | Umar Abbas | 24014119-069 | Umar-Abbas-069 | umar-code |
 |   Mahad    |  24014119-167     |   Mahadtech53   | mahad167 |
 ## Idea

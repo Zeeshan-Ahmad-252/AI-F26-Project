@@ -1,11 +1,11 @@
 # Smart Study & Exam Revision Planner Agent
 
 ## Team
-| Name | Roll Number | GitHub Username | Branch Name |
+| Name | Roll Number | GitHub | Branch Name |
 | :--- | :--- | :--- | :--- |
-| Zeeshan Ahmad | 24014119-252 | Zeeshan-Ahmad-252|zeeshan-252 |
-| Umar Abbas | 24014119-069 | Umar-Abbas-069 | umar-code |
-|   Mahad    |  24014119-167     |   Mahadtech53   | mahad167 |
+| Zeeshan Ahmad | 24014119-252 | https://github.com/Zeeshan-Ahmad-252|zeeshan-252 |
+| Umar Abbas | 24014119-069 | https://github.com/Umar-Abbas-069 | umar-code |
+|   Mahad    |  24014119-167     |   https://github.com/Mahadtech53   | mahad167 |
 ## Idea
 ### Problem Statement
 Students often struggle to manage their revision time effectively when exams approach. Traditional timetables are static and fail to adjust when a student gets stuck on a difficult topic or runs short on time, leading to poor exam preparation.
